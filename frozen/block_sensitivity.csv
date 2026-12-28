@@ -1,0 +1,4 @@
+block_days,continuous_scenarios,resamples,SPIN_minus_ReGAP_mae_lo95,SPIN_minus_ReGAP_mae_hi95,IDW_minus_ReGAP_mae_lo95,IDW_minus_ReGAP_mae_hi95
+3,10,5000,0.338745,0.534265,0.639033,0.935010
+7,10,5000,0.311761,0.568363,0.657621,0.916976
+14,10,5000,0.286899,0.598576,0.669230,0.887177

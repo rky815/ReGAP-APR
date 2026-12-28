@@ -1,0 +1,78 @@
+{
+  "dataset_sha256": "5c129ee133fdc22db58d56ebb190a57ea934287c532e039615352013df5a2043",
+  "seeds": [
+    20260331,
+    20260401,
+    20260402,
+    20260403,
+    20260404
+  ],
+  "paired_hashes": {
+    "point_5": {
+      "station_hours": 6836,
+      "q_sha256": "618464934bed828e76b4e59bc095f077f3d505b6ed8d1831207707fc203d488d"
+    },
+    "point_10": {
+      "station_hours": 13672,
+      "q_sha256": "0e0f8d7235404c513761c514e38c6173be8a9336e6cc90bc177ce85f4ef6eaba"
+    },
+    "point_20": {
+      "station_hours": 27344,
+      "q_sha256": "d59a0c365b429222b5b0df0ba80107ee7b73285563b46685024567777386b8e1"
+    },
+    "block_6h": {
+      "station_hours": 5700,
+      "q_sha256": "7ab4619f59e5eb7d6e251e844db225c49edc4f504698ca597ecdf941423c0289"
+    },
+    "block_12h": {
+      "station_hours": 11400,
+      "q_sha256": "aef1118092d1d56a05a413f4989c1684572b211f3acff5598a655285464ea0b1"
+    },
+    "block_24h": {
+      "station_hours": 22800,
+      "q_sha256": "30ece1c17cf311b972806958056cb769e467cbe3f0a5770f580f2c3d0dadf6ee"
+    },
+    "block_48h": {
+      "station_hours": 45600,
+      "q_sha256": "6ef909d9b2580198a87847e4aaa78b33a793dda1f8396d0f344354f5da491b42"
+    },
+    "block_72h": {
+      "station_hours": 66888,
+      "q_sha256": "014a6d40cd3b938eaa9a4a024e0a505cff2c55eb9e8ad8c909f3cf123f8efc0e",
+      "core_sha256": "8bfdf8ae19994f6a9d70cdf606b4f2fbd1fcf3f3ce40fa73dfc0a006ca20e143",
+      "core_n": 22817
+    },
+    "outage_24h": {
+      "station_hours": 6840,
+      "q_sha256": "bc0110d123940c44312ef3d1324eaa379667443910c10db8b6a2b4be4ac68871"
+    },
+    "outage_72h": {
+      "station_hours": 20520,
+      "q_sha256": "d246714bd7043ed4a2b49dbf7190eb487a5af225d4d9ba38010d627794fa4333",
+      "core_sha256": "d8c68db5afc82d187c3991cdf47ee0d8846d72f7af4a8d4b476781dc7770fa93",
+      "core_n": 6868
+    },
+    "outage_168h": {
+      "station_hours": 34608,
+      "q_sha256": "edc06c9b3129c79bc6a0b81572aa5fa8e0e132ed6bba55870cb6955ef25d5551",
+      "core_sha256": "3894ecf2a8f0ca7b29b9019831947d424a55f2fb3333c57968547ea948386f1c",
+      "core_n": 24781
+    },
+    "leave_station_out_5stations": {
+      "station_hours": 7276,
+      "q_sha256": "96561ff41f3af04dc0f39eac6ff6ed09488dff68bbbe809fb08283c1dcde2b30",
+      "core_sha256": "abb3c2b07ba7733dcb312d37019ad19f73fef4604798f5b7b53c1430ce980df0",
+      "core_n": 7036
+    },
+    "leave_station_out_10stations": {
+      "station_hours": 14538,
+      "q_sha256": "16b85df10ad49fdc48a2e30e180473432d0fd4331999978490a82f516f4ec584",
+      "core_sha256": "f03b644b53f3e6fb4da4eb3663afad39d76dc547079a887a74191e6882c94f45",
+      "core_n": 14060
+    },
+    "local_event": {
+      "station_hours": 2760,
+      "q_sha256": "99a056ed0cb4cf11e44ebed507b4bdafef18fca6ab12548b10673f5cbda9f330"
+    }
+  }
+}

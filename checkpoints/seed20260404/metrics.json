@@ -1,0 +1,37 @@
+{
+  "best_epoch": 88,
+  "best_val_mae": 3.5266873155321394,
+  "test_loss": 3.3413959482441777,
+  "test_metrics": {
+    "mae": 3.3286991119384766,
+    "rmse": 5.00738000869751,
+    "r2": 0.970107913017273,
+    "n": 136723
+  },
+  "selection_metric": "scenario_val_mae",
+  "no_neighbor_fallback_frac_overall": 0.0012522768670309653,
+  "alpha_cfg": {
+    "gap_log_alpha_threshold": 1.9459,
+    "gap_log_alpha_scale": 1.0,
+    "neighbor_alpha_threshold": 0.5,
+    "neighbor_alpha_scale": 0.15
+  },
+  "gap_bucket_boundaries": [
+    1.0,
+    6.0,
+    24.0
+  ],
+  "t_value_mean": 32.751773834228516,
+  "t_value_std": 30.503448486328125,
+  "graph_k": 10,
+  "graph_sigma_km": 200.0,
+  "propagation_mode": "adaptive",
+  "sampled_long_duration_stats_all_epochs": {
+    "n": 6000,
+    "p50": 26.91138024804892,
+    "p95": 521.9073434386218,
+    "p99": 692.5872104738042,
+    "max": 748.5745384220752
+  },
+  "device": "cuda"
+}

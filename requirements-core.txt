@@ -1,0 +1,7 @@
+# ReGAP, Python 3.12. The archived two-pass evaluation used PyTorch 2.6.0+cu124.
+# Select the cu124 build for the corresponding NVIDIA environment.
+# The upstream code release pins torch==2.5.1 instead.
+# NumPy and pandas ranges are compatibility constraints, not a frozen environment.
+torch==2.6.0
+numpy>=1.26,<3
+pandas>=2.2,<3

@@ -1,0 +1,6 @@
+# Optional dependencies for all eight classical methods on Python 3.12.
+# The first two packages suffice for --mode fast.
+numpy>=1.26,<3
+pandas>=2.2,<3
+scipy==1.16.3
+PyKrige==1.7.3

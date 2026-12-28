@@ -1,0 +1,16 @@
+key,draw,retained
+block_72h,partial1,0.5879888534545898
+outage_72h,partial1,0.5886160135269165
+outage_168h,partial1,0.5858529806137085
+leave_station_out_5stations,partial1,0.5845519304275513
+leave_station_out_10stations,partial1,0.5858302116394043
+block_72h,partial2,0.5887064933776855
+outage_72h,partial2,0.587699830532074
+outage_168h,partial2,0.586413562297821
+leave_station_out_5stations,partial2,0.5858438611030579
+leave_station_out_10stations,partial2,0.5864905714988708
+block_72h,partial3,0.5873340368270874
+outage_72h,partial3,0.5872125029563904
+outage_168h,partial3,0.5867718458175659
+leave_station_out_5stations,partial3,0.5827652812004089
+leave_station_out_10stations,partial3,0.5856238603591919

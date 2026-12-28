@@ -1,0 +1,60 @@
+{
+  "run_id": "seed20260402",
+  "seed": 20260402,
+  "seq_len": 24,
+  "hidden_dim": 64,
+  "num_layers": 1,
+  "dropout": 0.1,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "batch_size": 32,
+  "epochs": 100,
+  "graph_k": 10,
+  "graph_sigma_km": 200.0,
+  "propagation_mode": "adaptive",
+  "wind_alpha": 1.5,
+  "initial_missing_mix": 0.15,
+  "gap_log_alpha_threshold": 1.9459,
+  "gap_log_alpha_scale": 1.0,
+  "neighbor_alpha_threshold": 0.5,
+  "neighbor_alpha_scale": 0.15,
+  "split": {
+    "train_end": "2024-08-31 23:00:00",
+    "val_end": "2024-10-31 23:00:00"
+  },
+  "synthetic_augmentation": {
+    "short_lengths": [
+      6,
+      12,
+      18,
+      24
+    ],
+    "n_short_single_events": 300,
+    "n_short_multi_events": 250,
+    "multi_frac_range": [
+      0.0,
+      0.5
+    ],
+    "n_long_single_events": 60,
+    "long_duration_range_h": [
+      1.0,
+      750.0
+    ],
+    "n_whole_station_events": 8,
+    "whole_station_coverage": 0.97,
+    "val_n_long_single_events": 40,
+    "val_n_whole_station_events": 6
+  },
+  "scenario_selection": {
+    "enabled": true,
+    "val_mask_file": "data/masks/val_masks_pm25.npz",
+    "val_start": "2024-09-01 00:00:00",
+    "selection_types": [
+      "block",
+      "outage"
+    ],
+    "synthetic_val_seed": 999001,
+    "min_epoch": 3,
+    "val_tolerance": 1.0
+  }
+}
